@@ -26,13 +26,13 @@
 ## 八位奶家人
 
 <table>
-<tr>
+<tr valign="top">
 <td align="center" width="25%"><img src="images/kart-wa.jpg" alt="奶蛙"><br><b>奶蛙</b><br>呱呱大跳<br><sub>一跃而起，落地震翻周围对手</sub></td>
 <td align="center" width="25%"><img src="images/kart-shu.jpg" alt="奶鼠"><br><b>奶鼠</b><br>见奶就抢<br><sub>抢走附近对手的奶瓶，边吸边冲</sub></td>
-<td align="center" width="25%"><img src="images/kart-gou.jpg" alt="奶狗"><br><b>奶狗</b><br>撒欢狂奔<br><sub>连冲四秒，撞谁谁翻</sub></td>
+<td align="center" width="25%"><img src="images/kart-gou.jpg" alt="奶狗"><br><b>奶狗</b><br>撒欢狂奔<br><sub>连冲四秒，撞谁谁翻，草地也不减速</sub></td>
 <td align="center" width="25%"><img src="images/kart-dan.jpg" alt="奶蛋"><br><b>奶蛋</b><br>滚蛋护体<br><sub>三颗奶蛋绕着车转，谁碰谁翻</sub></td>
 </tr>
-<tr>
+<tr valign="top">
 <td align="center"><img src="images/kart-fen.jpg" alt="奶粉"><br><b>奶粉</b><br>奶粉迷雾<br><sub>一路撒奶粉，后车又慢又看不清</sub></td>
 <td align="center"><img src="images/kart-ji.jpg" alt="奶鸡"><br><b>奶鸡</b><br>连环下蛋<br><sub>一口气甩出三颗追踪奶蛋弹</sub></td>
 <td align="center"><img src="images/kart-tu.jpg" alt="奶兔"><br><b>奶兔</b><br>兔子三连跳<br><sub>连蹦三下，空中谁也打不着</sub></td>
